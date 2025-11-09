@@ -1,0 +1,250 @@
+2025-11-09 17:23:32.766 | INFO     | __main__:<module>:5 -  Starting California Ski Shops Scraper...
+2025-11-09 17:23:32.767 | INFO     | src.scraper:scrape_california_ski_shops:12 - Starting Playwright browser...
+2025-11-09 17:23:33.631 | INFO     | src.scraper:scrape_california_ski_shops:19 - Opening main page...
+2025-11-09 17:23:39.539 | INFO     | src.scraper:scrape_california_ski_shops:24 - Found 242 shop cards.
+2025-11-09 17:23:39.585 | INFO     | src.scraper:scrape_california_ski_shops:31 - [1] 13th Floor Wake Board Towers
+2025-11-09 17:23:42.881 | INFO     | src.scraper:scrape_california_ski_shops:31 - [2] Abbey Rose
+2025-11-09 17:23:45.257 | INFO     | src.scraper:scrape_california_ski_shops:31 - [3] Above & Beyond Sports
+2025-11-09 17:23:47.523 | INFO     | src.scraper:scrape_california_ski_shops:31 - [4] Action Sports
+2025-11-09 17:23:50.704 | INFO     | src.scraper:scrape_california_ski_shops:31 - [5] Action Sports
+2025-11-09 17:23:53.378 | INFO     | src.scraper:scrape_california_ski_shops:31 - [6] Active Life Store
+2025-11-09 17:23:53.392 | INFO     | src.scraper:scrape_california_ski_shops:31 - [7] Adventure Ski & Snowboard School
+2025-11-09 17:23:57.183 | INFO     | src.scraper:scrape_california_ski_shops:31 - [8] Alpenglow Sports
+2025-11-09 17:24:00.936 | INFO     | src.scraper:scrape_california_ski_shops:31 - [9] Any Mountain
+2025-11-09 17:24:00.946 | INFO     | src.scraper:scrape_california_ski_shops:31 - [10] Any Mountain - Berkeley
+2025-11-09 17:24:00.955 | INFO     | src.scraper:scrape_california_ski_shops:31 - [11] Any Mountain - Corte Madera
+2025-11-09 17:24:00.970 | INFO     | src.scraper:scrape_california_ski_shops:31 - [12] Any Mountain - Fremont
+2025-11-09 17:24:00.980 | INFO     | src.scraper:scrape_california_ski_shops:31 - [13] Any Mountain - Redwood City
+2025-11-09 17:24:00.992 | INFO     | src.scraper:scrape_california_ski_shops:31 - [14] Baker Street Snow
+2025-11-09 17:24:08.376 | INFO     | src.scraper:scrape_california_ski_shops:31 - [15] BDXsports
+2025-11-09 17:24:08.392 | INFO     | src.scraper:scrape_california_ski_shops:31 - [16] Bear Valley Cross Country
+2025-11-09 17:24:12.355 | INFO     | src.scraper:scrape_california_ski_shops:31 - [17] Bear Valley Ski and Board Shop
+2025-11-09 17:24:15.341 | INFO     | src.scraper:scrape_california_ski_shops:31 - [18] Bentz Ski Chalet
+2025-11-09 17:24:15.355 | INFO     | src.scraper:scrape_california_ski_shops:31 - [19] BestFit Boots
+2025-11-09 17:24:20.792 | INFO     | src.scraper:scrape_california_ski_shops:31 - [20] Big Bear Mountain Ski & Snowboard Rentals
+2025-11-09 17:24:23.600 | INFO     | src.scraper:scrape_california_ski_shops:31 - [21] Big Benny's Board Rentals
+2025-11-09 17:24:26.535 | INFO     | src.scraper:scrape_california_ski_shops:31 - [22] Bike & Ski E.R.
+2025-11-09 17:24:30.511 | INFO     | src.scraper:scrape_california_ski_shops:31 - [23] Blauer Board Shop
+2025-11-09 17:24:33.086 | INFO     | src.scraper:scrape_california_ski_shops:31 - [24] BlueZone Sports - Roseville
+2025-11-09 17:24:36.185 | INFO     | src.scraper:scrape_california_ski_shops:31 - [25] BlueZone Sports - South Lake Tahoe
+2025-11-09 17:24:39.252 | INFO     | src.scraper:scrape_california_ski_shops:31 - [26] BlueZone Sports - Truckee
+2025-11-09 17:24:42.130 | INFO     | src.scraper:scrape_california_ski_shops:31 - [27] Butterbox
+2025-11-09 17:24:45.606 | INFO     | src.scraper:scrape_california_ski_shops:31 - [28] California Ski Company
+2025-11-09 17:24:48.228 | INFO     | src.scraper:scrape_california_ski_shops:31 - [29] CBS Boardshop & Ski
+2025-11-09 17:24:51.636 | INFO     | src.scraper:scrape_california_ski_shops:31 - [30] Clark's Snow Sports Rancho Cordova
+2025-11-09 17:24:54.457 | INFO     | src.scraper:scrape_california_ski_shops:31 - [31] Clark's Snow Sports Roseville
+2025-11-09 17:24:57.064 | INFO     | src.scraper:scrape_california_ski_shops:31 - [32] Click Carabiner
+2025-11-09 17:24:59.325 | INFO     | src.scraper:scrape_california_ski_shops:31 - [33] Coalition Snow
+2025-11-09 17:25:02.371 | INFO     | src.scraper:scrape_california_ski_shops:31 - [34] Demo Sport
+2025-11-09 17:25:05.364 | INFO     | src.scraper:scrape_california_ski_shops:31 - [35] Dodge Ridge Mountain Resort
+2025-11-09 17:25:09.155 | INFO     | src.scraper:scrape_california_ski_shops:31 - [36] Donner Ski Shop
+2025-11-09 17:25:12.681 | INFO     | src.scraper:scrape_california_ski_shops:31 - [37] Dreamruns
+2025-11-09 17:25:15.613 | INFO     | src.scraper:scrape_california_ski_shops:31 - [38] Encinitas Ski and Snow
+2025-11-09 17:25:18.063 | INFO     | src.scraper:scrape_california_ski_shops:31 - [39] Ernie's Tackle & Ski Shop
+2025-11-09 17:25:21.305 | INFO     | src.scraper:scrape_california_ski_shops:31 - [40] Fast Ski Sports
+2025-11-09 17:25:23.840 | INFO     | src.scraper:scrape_california_ski_shops:31 - [41] Fifth Season Inc.
+2025-11-09 17:25:27.316 | INFO     | src.scraper:scrape_california_ski_shops:31 - [42] Footloose Sports
+2025-11-09 17:25:30.357 | INFO     | src.scraper:scrape_california_ski_shops:31 - [43] Gardtman Skiing International
+2025-11-09 17:25:30.368 | INFO     | src.scraper:scrape_california_ski_shops:31 - [44] Getboards Big Bears Ski & Snowboard Rentals
+2025-11-09 17:25:32.613 | INFO     | src.scraper:scrape_california_ski_shops:31 - [45] Getboards - Ski & Snowboard Rentals
+2025-11-09 17:25:35.015 | INFO     | src.scraper:scrape_california_ski_shops:31 - [46] Goldsmiths Sports
+2025-11-09 17:25:37.458 | INFO     | src.scraper:scrape_california_ski_shops:31 - [47] Goldwin San Francisco
+2025-11-09 17:25:39.977 | INFO     | src.scraper:scrape_california_ski_shops:31 - [48] Gondola Ski & Sport
+2025-11-09 17:25:42.698 | INFO     | src.scraper:scrape_california_ski_shops:31 - [49] Granite Chief Ski & Mountain Shop
+2025-11-09 17:25:45.570 | INFO     | src.scraper:scrape_california_ski_shops:31 - [50] Green Room OC | Extreme Outdoors Sports Store
+2025-11-09 17:25:48.477 | INFO     | src.scraper:scrape_california_ski_shops:31 - [51] Green Room OC | Extreme Outdoors Sports Store | Snowboard & Skis
+2025-11-09 17:25:50.895 | INFO     | src.scraper:scrape_california_ski_shops:31 - [52] Green Room Snowboard & Ski Rentals & Repair | Mammoth Store
+2025-11-09 17:25:57.502 | INFO     | src.scraper:scrape_california_ski_shops:31 - [53] Hansen Surfboards
+2025-11-09 17:26:00.664 | INFO     | src.scraper:scrape_california_ski_shops:31 - [54] Havasu Watercraft Inc
+2025-11-09 17:26:00.677 | INFO     | src.scraper:scrape_california_ski_shops:31 - [55] Heavenly Sports - CA Main Lodge Rental
+2025-11-09 17:26:03.161 | INFO     | src.scraper:scrape_california_ski_shops:31 - [56] Heavenly Sports - CA Main Lodge Retail
+2025-11-09 17:26:03.174 | INFO     | src.scraper:scrape_california_ski_shops:31 - [57] Heavenly Sports - Cecil's Plaza
+2025-11-09 17:26:06.201 | INFO     | src.scraper:scrape_california_ski_shops:31 - [58] Heavenly Sports - Gondola Sports
+2025-11-09 17:26:09.250 | INFO     | src.scraper:scrape_california_ski_shops:31 - [59] Heavenly Sports - Lakeland Village
+2025-11-09 17:26:12.229 | INFO     | src.scraper:scrape_california_ski_shops:31 - [60] Heavenly Sports - Lake Tahoe Resort Hotel
+2025-11-09 17:26:14.789 | INFO     | src.scraper:scrape_california_ski_shops:31 - [61] Heavenly Sports - Marriott
+2025-11-09 17:26:17.291 | INFO     | src.scraper:scrape_california_ski_shops:31 - [62] Heavenly Sports -Tamarack
+2025-11-09 17:26:20.038 | INFO     | src.scraper:scrape_california_ski_shops:31 - [63] Heidi's Ski Shop
+2025-11-09 17:26:23.652 | INFO     | src.scraper:scrape_california_ski_shops:31 - [64] Heidi's Ski Shop
+2025-11-09 17:26:26.669 | INFO     | src.scraper:scrape_california_ski_shops:31 - [65] Helm of Sun Valley
+2025-11-09 17:26:32.017 | INFO     | src.scraper:scrape_california_ski_shops:31 - [66] Helm Of Sun Valley
+2025-11-09 17:26:37.731 | INFO     | src.scraper:scrape_california_ski_shops:31 - [67] Helm of Sun Valley | San Jose
+2025-11-09 17:26:40.395 | INFO     | src.scraper:scrape_california_ski_shops:31 - [68] Hughes Ski Hut
+2025-11-09 17:26:43.819 | INFO     | src.scraper:scrape_california_ski_shops:31 - [69] June Mountain Chalet
+2025-11-09 17:26:47.047 | INFO     | src.scraper:scrape_california_ski_shops:31 - [70] Ken's Bike-Ski-Board
+2025-11-09 17:26:49.291 | INFO     | src.scraper:scrape_california_ski_shops:31 - [71] Kirkwood Mountain Sports
+2025-11-09 17:26:53.741 | INFO     | src.scraper:scrape_california_ski_shops:31 - [72] Kirkwood Mountain Sports - Timber Creek
+2025-11-09 17:26:56.523 | INFO     | src.scraper:scrape_california_ski_shops:31 - [73] Kirkwood Village Demos
+2025-11-09 17:26:58.925 | INFO     | src.scraper:scrape_california_ski_shops:31 - [74] Kirkwood Village Rentals
+2025-11-09 17:27:01.728 | INFO     | src.scraper:scrape_california_ski_shops:31 - [75] Land Park Ski & Sports
+2025-11-09 17:27:04.162 | INFO     | src.scraper:scrape_california_ski_shops:31 - [76] LA Skylights
+2025-11-09 17:27:04.176 | INFO     | src.scraper:scrape_california_ski_shops:31 - [77] Last Minute Gear
+2025-11-09 17:27:07.213 | INFO     | src.scraper:scrape_california_ski_shops:31 - [78] Leroy's Ski & Snowboard Shop
+2025-11-09 17:27:07.221 | INFO     | src.scraper:scrape_california_ski_shops:31 - [79] Leroy's Ski & Snowboard Shop - Summit
+2025-11-09 17:27:09.470 | INFO     | src.scraper:scrape_california_ski_shops:31 - [80] Mammoth Mountaineering Supply
+2025-11-09 17:27:12.753 | INFO     | src.scraper:scrape_california_ski_shops:31 - [81] Mammoth Mountain Ski Area
+2025-11-09 17:27:15.861 | INFO     | src.scraper:scrape_california_ski_shops:31 - [82] Mammoth Sports - Main Lodge
+2025-11-09 17:27:15.875 | INFO     | src.scraper:scrape_california_ski_shops:31 - [83] Mammoth Sports - The Village
+2025-11-09 17:27:18.682 | INFO     | src.scraper:scrape_california_ski_shops:31 - [84] Marin Outdoor Trading Co.
+2025-11-09 17:27:20.935 | INFO     | src.scraper:scrape_california_ski_shops:31 - [85] Mc Grath's Ski & Board Rentals
+2025-11-09 17:27:23.508 | INFO     | src.scraper:scrape_california_ski_shops:31 - [86] Mel Cotton's Sporting Goods
+2025-11-09 17:27:26.090 | INFO     | src.scraper:scrape_california_ski_shops:31 - [87] Mile High Sports
+2025-11-09 17:27:29.041 | INFO     | src.scraper:scrape_california_ski_shops:31 - [88] Mine Children's Apparel
+2025-11-09 17:27:31.497 | INFO     | src.scraper:scrape_california_ski_shops:31 - [89] Mountain Air Sports
+2025-11-09 17:27:33.751 | INFO     | src.scraper:scrape_california_ski_shops:31 - [90] Mountain Life Supply co
+2025-11-09 17:27:36.613 | INFO     | src.scraper:scrape_california_ski_shops:31 - [91] Mountain Mike's Sports
+2025-11-09 17:27:39.890 | INFO     | src.scraper:scrape_california_ski_shops:31 - [92] Mountain Mike's Tees and Skis
+2025-11-09 17:27:42.717 | INFO     | src.scraper:scrape_california_ski_shops:31 - [93] Mountain West
+2025-11-09 17:27:45.584 | INFO     | src.scraper:scrape_california_ski_shops:31 - [94] New & Used Tahoe Sports
+2025-11-09 17:27:45.595 | INFO     | src.scraper:scrape_california_ski_shops:31 - [95] Nobaday
+2025-11-09 17:27:51.461 | INFO     | src.scraper:scrape_california_ski_shops:31 - [96] NORDIK Eyewear
+2025-11-09 17:27:54.280 | INFO     | src.scraper:scrape_california_ski_shops:31 - [97] Norpine Flyfisher / Norpine Mountain Sports
+2025-11-09 17:27:56.762 | INFO     | src.scraper:scrape_california_ski_shops:31 - [98] Northstar - Adventure Guiding and Learning Center
+2025-11-09 17:27:59.751 | INFO     | src.scraper:scrape_california_ski_shops:31 - [99] Northstar Cross-Country, Telemark, and Snowshoe Center
+2025-11-09 17:28:02.850 | INFO     | src.scraper:scrape_california_ski_shops:31 - [100] Northstar - Mid Mountain Demo
+2025-11-09 17:28:05.796 | INFO     | src.scraper:scrape_california_ski_shops:31 - [101] Northstar - Mid Mountain Retail
+2025-11-09 17:28:05.808 | INFO     | src.scraper:scrape_california_ski_shops:31 - [102] Northstar Performance Demo
+2025-11-09 17:28:08.975 | INFO     | src.scraper:scrape_california_ski_shops:31 - [103] Northstar Sports - Delivery
+2025-11-09 17:28:11.146 | INFO     | src.scraper:scrape_california_ski_shops:31 - [104] Northstar Sports - Village Rental
+2025-11-09 17:28:13.885 | INFO     | src.scraper:scrape_california_ski_shops:31 - [105] OC Snowsports
+2025-11-09 17:28:17.590 | INFO     | src.scraper:scrape_california_ski_shops:31 - [106] OC Sports Equipment
+2025-11-09 17:28:17.601 | INFO     | src.scraper:scrape_california_ski_shops:31 - [107] Old Town Sports
+2025-11-09 17:28:20.453 | INFO     | src.scraper:scrape_california_ski_shops:31 - [108] Olympic Bootworks
+2025-11-09 17:28:22.792 | INFO     | src.scraper:scrape_california_ski_shops:31 - [109] Olympic Bootworks South Lake Tahoe
+2025-11-09 17:28:25.211 | INFO     | src.scraper:scrape_california_ski_shops:31 - [110] Olympic Valley Ski & Bike
+2025-11-09 17:28:27.523 | INFO     | src.scraper:scrape_california_ski_shops:31 - [111] Orion foot orthotics
+2025-11-09 17:28:30.083 | INFO     | src.scraper:scrape_california_ski_shops:31 - [112] Outback Adventures
+2025-11-09 17:28:33.608 | INFO     | src.scraper:scrape_california_ski_shops:31 - [113] Pacos Truckee
+2025-11-09 17:28:36.829 | INFO     | src.scraper:scrape_california_ski_shops:31 - [114] Parallel Mountain Sports
+2025-11-09 17:28:39.907 | INFO     | src.scraper:scrape_california_ski_shops:31 - [115] Peninsula Ski Club
+2025-11-09 17:28:43.181 | INFO     | src.scraper:scrape_california_ski_shops:31 - [116] P.F.McMullin Co.
+2025-11-09 17:28:46.460 | INFO     | src.scraper:scrape_california_ski_shops:31 - [117] PFpowder
+2025-11-09 17:28:51.379 | INFO     | src.scraper:scrape_california_ski_shops:31 - [118] Phil's Ski & Snowboard
+2025-11-09 17:28:54.263 | INFO     | src.scraper:scrape_california_ski_shops:31 - [119] Play It Again Sports
+2025-11-09 17:28:57.584 | INFO     | src.scraper:scrape_california_ski_shops:31 - [120] Play It Again Sports San Diego (Scripps Mesa)
+2025-11-09 17:29:00.746 | INFO     | src.scraper:scrape_california_ski_shops:31 - [121] PlumpJack Sport
+2025-11-09 17:29:03.569 | INFO     | src.scraper:scrape_california_ski_shops:31 - [122] Potter's Mtn. Sports
+2025-11-09 17:29:06.533 | INFO     | src.scraper:scrape_california_ski_shops:31 - [123] Powder House Ski and Snowboard At The Gondola
+2025-11-09 17:29:09.800 | INFO     | src.scraper:scrape_california_ski_shops:31 - [124] Powder House Ski and Snowboard Main Store
+2025-11-09 17:29:13.285 | INFO     | src.scraper:scrape_california_ski_shops:31 - [125] Powder House Ski & Board: Delivery Service
+2025-11-09 17:29:16.858 | INFO     | src.scraper:scrape_california_ski_shops:31 - [126] Powder House Ski & Board: Express Ski Store
+2025-11-09 17:29:20.063 | INFO     | src.scraper:scrape_california_ski_shops:31 - [127] Powder House Ski & Board: Pro Snow
+2025-11-09 17:29:23.619 | INFO     | src.scraper:scrape_california_ski_shops:31 - [128] Powder House Stateline at Zalanta
+2025-11-09 17:29:27.111 | INFO     | src.scraper:scrape_california_ski_shops:31 - [129] Quiver Products
+2025-11-09 17:29:27.124 | INFO     | src.scraper:scrape_california_ski_shops:31 - [130] REI
+2025-11-09 17:29:30.590 | INFO     | src.scraper:scrape_california_ski_shops:31 - [131] REI
+2025-11-09 17:29:33.452 | INFO     | src.scraper:scrape_california_ski_shops:31 - [132] REI
+2025-11-09 17:29:37.029 | INFO     | src.scraper:scrape_california_ski_shops:31 - [133] REI
+2025-11-09 17:29:42.466 | INFO     | src.scraper:scrape_california_ski_shops:31 - [134] REI
+2025-11-09 17:29:42.482 | INFO     | src.scraper:scrape_california_ski_shops:31 - [135] REI
+2025-11-09 17:29:45.944 | INFO     | src.scraper:scrape_california_ski_shops:31 - [136] REI
+2025-11-09 17:29:49.757 | INFO     | src.scraper:scrape_california_ski_shops:31 - [137] REI
+2025-11-09 17:29:53.312 | INFO     | src.scraper:scrape_california_ski_shops:31 - [138] REI
+2025-11-09 17:29:57.427 | INFO     | src.scraper:scrape_california_ski_shops:31 - [139] REI
+2025-11-09 17:30:00.692 | INFO     | src.scraper:scrape_california_ski_shops:31 - [140] REI
+2025-11-09 17:30:03.982 | INFO     | src.scraper:scrape_california_ski_shops:31 - [141] REI
+2025-11-09 17:30:07.643 | INFO     | src.scraper:scrape_california_ski_shops:31 - [142] REI
+2025-11-09 17:30:13.086 | INFO     | src.scraper:scrape_california_ski_shops:31 - [143] REI
+2025-11-09 17:30:16.356 | INFO     | src.scraper:scrape_california_ski_shops:31 - [144] REI
+2025-11-09 17:30:19.453 | INFO     | src.scraper:scrape_california_ski_shops:31 - [145] REI
+2025-11-09 17:30:23.011 | INFO     | src.scraper:scrape_california_ski_shops:31 - [146] REI
+2025-11-09 17:30:27.490 | INFO     | src.scraper:scrape_california_ski_shops:31 - [147] REI
+2025-11-09 17:30:30.393 | INFO     | src.scraper:scrape_california_ski_shops:31 - [148] REI
+2025-11-09 17:30:33.882 | INFO     | src.scraper:scrape_california_ski_shops:31 - [149] REI
+2025-11-09 17:30:37.497 | INFO     | src.scraper:scrape_california_ski_shops:31 - [150] REI
+2025-11-09 17:30:40.928 | INFO     | src.scraper:scrape_california_ski_shops:31 - [151] REI
+2025-11-09 17:30:44.211 | INFO     | src.scraper:scrape_california_ski_shops:31 - [152] REI
+2025-11-09 17:30:47.496 | INFO     | src.scraper:scrape_california_ski_shops:31 - [153] REI
+2025-11-09 17:30:54.434 | INFO     | src.scraper:scrape_california_ski_shops:31 - [154] REI
+2025-11-09 17:30:59.814 | INFO     | src.scraper:scrape_california_ski_shops:31 - [155] REI
+2025-11-09 17:31:04.033 | INFO     | src.scraper:scrape_california_ski_shops:31 - [156] REI
+2025-11-09 17:31:07.551 | INFO     | src.scraper:scrape_california_ski_shops:31 - [157] REI
+2025-11-09 17:31:10.382 | INFO     | src.scraper:scrape_california_ski_shops:31 - [158] REI
+2025-11-09 17:31:13.696 | INFO     | src.scraper:scrape_california_ski_shops:31 - [159] REI
+2025-11-09 17:31:17.183 | INFO     | src.scraper:scrape_california_ski_shops:31 - [160] REI
+2025-11-09 17:31:22.889 | INFO     | src.scraper:scrape_california_ski_shops:31 - [161] REI
+2025-11-09 17:31:26.406 | INFO     | src.scraper:scrape_california_ski_shops:31 - [162] REI Ski & Snowboard Shop
+2025-11-09 17:31:29.998 | INFO     | src.scraper:scrape_california_ski_shops:31 - [163] RMU Truckee
+2025-11-09 17:31:33.463 | INFO     | src.scraper:scrape_california_ski_shops:31 - [164] Rocklin Ski & Snowboard
+2025-11-09 17:31:36.843 | INFO     | src.scraper:scrape_california_ski_shops:31 - [165] Shaver Lake Sports Inc
+2025-11-09 17:31:40.813 | INFO     | src.scraper:scrape_california_ski_shops:31 - [166] Sierra-at-Tahoe Resort
+2025-11-09 17:31:44.976 | INFO     | src.scraper:scrape_california_ski_shops:31 - [167] Sierra Nevada Adventure Co
+2025-11-09 17:31:48.455 | INFO     | src.scraper:scrape_california_ski_shops:31 - [168] Sierra Ski & Cycle Works
+2025-11-09 17:31:51.813 | INFO     | src.scraper:scrape_california_ski_shops:31 - [169] Ski Butlers Ski Rental Delivery
+2025-11-09 17:31:55.275 | INFO     | src.scraper:scrape_california_ski_shops:31 - [170] SkiNet Sports
+2025-11-09 17:31:55.288 | INFO     | src.scraper:scrape_california_ski_shops:31 - [171] Ski Renter
+2025-11-09 17:31:58.449 | INFO     | src.scraper:scrape_california_ski_shops:31 - [172] Ski & Snowboard Outlet
+2025-11-09 17:32:01.928 | INFO     | src.scraper:scrape_california_ski_shops:31 - [173] Ski Wear Outlet
+2025-11-09 17:32:01.943 | INFO     | src.scraper:scrape_california_ski_shops:31 - [174] Smooth Rides | Tahoe Ski Tuning & Race Shop | Truckee, CA
+2025-11-09 17:32:01.964 | INFO     | src.scraper:scrape_california_ski_shops:31 - [175] Snowdrift Ski Shop
+2025-11-09 17:32:05.831 | INFO     | src.scraper:scrape_california_ski_shops:31 - [176] SnowJam San Diego
+2025-11-09 17:32:08.996 | INFO     | src.scraper:scrape_california_ski_shops:31 - [177] Snow Mountain
+2025-11-09 17:32:12.538 | INFO     | src.scraper:scrape_california_ski_shops:31 - [178] Snowshoe Thompson's Ski and Snowboard Rentals
+2025-11-09 17:32:16.163 | INFO     | src.scraper:scrape_california_ski_shops:31 - [179] South Tahoe Ski and Snowboard Rentals
+2025-11-09 17:32:19.202 | INFO     | src.scraper:scrape_california_ski_shops:31 - [180] Sports Basement Berkeley
+2025-11-09 17:32:22.325 | INFO     | src.scraper:scrape_california_ski_shops:31 - [181] Sports Basement Bryant Street
+2025-11-09 17:32:25.093 | INFO     | src.scraper:scrape_california_ski_shops:31 - [182] Sports Basement Campbell
+2025-11-09 17:32:28.176 | INFO     | src.scraper:scrape_california_ski_shops:31 - [183] Sports Basement Novato
+2025-11-09 17:32:31.727 | INFO     | src.scraper:scrape_california_ski_shops:31 - [184] Sports Basement Orange County
+2025-11-09 17:32:34.796 | INFO     | src.scraper:scrape_california_ski_shops:31 - [185] Sports Basement Presidio
+2025-11-09 17:32:37.979 | INFO     | src.scraper:scrape_california_ski_shops:31 - [186] Sports Basement Redwood City
+2025-11-09 17:32:40.936 | INFO     | src.scraper:scrape_california_ski_shops:31 - [187] Sports Basement San Ramon
+2025-11-09 17:32:44.180 | INFO     | src.scraper:scrape_california_ski_shops:31 - [188] Sports Basement Santa Rosa
+2025-11-09 17:32:48.113 | INFO     | src.scraper:scrape_california_ski_shops:31 - [189] Sports Basement Stonestown
+2025-11-09 17:32:52.197 | INFO     | src.scraper:scrape_california_ski_shops:31 - [190] Sports Basement Sunnyvale
+2025-11-09 17:32:55.381 | INFO     | src.scraper:scrape_california_ski_shops:31 - [191] Sports Basement Walnut Creek
+2025-11-09 17:32:58.898 | INFO     | src.scraper:scrape_california_ski_shops:31 - [192] Sports LTD
+2025-11-09 17:33:02.131 | INFO     | src.scraper:scrape_california_ski_shops:31 - [193] Sports Shop
+2025-11-09 17:33:05.397 | INFO     | src.scraper:scrape_california_ski_shops:31 - [194] Start Haus Ski & Bike
+2025-11-09 17:33:08.796 | INFO     | src.scraper:scrape_california_ski_shops:31 - [195] Stick Docs Ski Shop
+2025-11-09 17:33:12.065 | INFO     | src.scraper:scrape_california_ski_shops:31 - [196] Stick Docs Ski & Snowboard Repairs
+2025-11-09 17:33:15.488 | INFO     | src.scraper:scrape_california_ski_shops:31 - [197] Stubborn Goat Bike Shop and Ski Service
+2025-11-09 17:33:18.830 | INFO     | src.scraper:scrape_california_ski_shops:31 - [198] Sugar Bowl
+2025-11-09 17:33:21.884 | INFO     | src.scraper:scrape_california_ski_shops:31 - [199] Sugar Bowl Resort
+2025-11-09 17:33:25.179 | INFO     | src.scraper:scrape_california_ski_shops:31 - [200] Sugar Bowl Village Ski & Sports
+2025-11-09 17:33:28.666 | INFO     | src.scraper:scrape_california_ski_shops:31 - [201] Sunrise Ski and Snowboard Rental
+2025-11-09 17:33:32.161 | INFO     | src.scraper:scrape_california_ski_shops:31 - [202] Sunshine Freestyle Sports
+2025-11-09 17:33:32.173 | INFO     | src.scraper:scrape_california_ski_shops:31 - [203] Sun & Ski Sports
+2025-11-09 17:33:35.726 | INFO     | src.scraper:scrape_california_ski_shops:31 - [204] Sunsports
+2025-11-09 17:33:40.950 | INFO     | src.scraper:scrape_california_ski_shops:31 - [205] Surefoot
+2025-11-09 17:33:45.664 | INFO     | src.scraper:scrape_california_ski_shops:31 - [206] Surefoot
+2025-11-09 17:33:48.732 | INFO     | src.scraper:scrape_california_ski_shops:31 - [207] Surefoot
+2025-11-09 17:33:52.422 | INFO     | src.scraper:scrape_california_ski_shops:31 - [208] Surefoot
+2025-11-09 17:33:55.895 | INFO     | src.scraper:scrape_california_ski_shops:31 - [209] Tahoe Dave's Skis & Boards
+2025-11-09 17:33:59.391 | INFO     | src.scraper:scrape_california_ski_shops:31 - [210] Tahoe Dave's Skis & Boards
+2025-11-09 17:34:02.565 | INFO     | src.scraper:scrape_california_ski_shops:31 - [211] Tahoe Dave's Skis & Boards
+2025-11-09 17:34:05.731 | INFO     | src.scraper:scrape_california_ski_shops:31 - [212] Tahoe Dave's Skis & Boards
+2025-11-09 17:34:08.512 | INFO     | src.scraper:scrape_california_ski_shops:31 - [213] Tahoe Demo Ctr
+2025-11-09 17:34:08.522 | INFO     | src.scraper:scrape_california_ski_shops:31 - [214] Tahoe Mountain Sports
+2025-11-09 17:34:11.969 | INFO     | src.scraper:scrape_california_ski_shops:31 - [215] Tahoe Sports Hub
+2025-11-09 17:34:15.366 | INFO     | src.scraper:scrape_california_ski_shops:31 - [216] Tahoe Sports Ltd.
+2025-11-09 17:34:18.634 | INFO     | src.scraper:scrape_california_ski_shops:31 - [217] Tahoe Used Ski and Snowboard
+2025-11-09 17:34:21.728 | INFO     | src.scraper:scrape_california_ski_shops:31 - [218] Tantra444
+2025-11-09 17:34:24.983 | INFO     | src.scraper:scrape_california_ski_shops:31 - [219] Tantra444 Competition Wear Swimsuits 4 Less/ Snow Clothes 4 Less
+2025-11-09 17:34:28.146 | INFO     | src.scraper:scrape_california_ski_shops:31 - [220] The BackCountry
+2025-11-09 17:34:31.438 | INFO     | src.scraper:scrape_california_ski_shops:31 - [221] The Boardinghouse
+2025-11-09 17:34:34.613 | INFO     | src.scraper:scrape_california_ski_shops:31 - [222] The Hermit's Hut
+2025-11-09 17:34:40.603 | INFO     | src.scraper:scrape_california_ski_shops:31 - [223] The Ski Renter of Mountain View
+2025-11-09 17:34:44.225 | INFO     | src.scraper:scrape_california_ski_shops:31 - [224] The Ski Saver
+2025-11-09 17:34:47.520 | INFO     | src.scraper:scrape_california_ski_shops:31 - [225] Tim Muhic Ski & Snowboard
+2025-11-09 17:34:47.535 | INFO     | src.scraper:scrape_california_ski_shops:31 - [226] Tom Wohrman Sports
+2025-11-09 17:34:51.298 | INFO     | src.scraper:scrape_california_ski_shops:31 - [227] Truckee Ski Tuning
+2025-11-09 17:34:54.780 | INFO     | src.scraper:scrape_california_ski_shops:31 - [228] TrueNorth - Northstar Village
+2025-11-09 17:34:58.268 | INFO     | src.scraper:scrape_california_ski_shops:31 - [229] TrueNorth - Ritz Carlton
+2025-11-09 17:35:01.637 | INFO     | src.scraper:scrape_california_ski_shops:31 - [230] Twin Bear Equipment Rentals
+2025-11-09 17:35:05.047 | INFO     | src.scraper:scrape_california_ski_shops:31 - [231] Twin Bear Ski & Board
+2025-11-09 17:35:08.164 | INFO     | src.scraper:scrape_california_ski_shops:31 - [232] Twin Bear Ski & Board
+2025-11-09 17:35:11.234 | INFO     | src.scraper:scrape_california_ski_shops:31 - [233] Uli Seiler Ski Shop
+2025-11-09 17:35:15.045 | INFO     | src.scraper:scrape_california_ski_shops:31 - [234] Viking Ski Club
+2025-11-09 17:35:18.134 | INFO     | src.scraper:scrape_california_ski_shops:31 - [235] Villa Lagos
+2025-11-09 17:35:22.216 | INFO     | src.scraper:scrape_california_ski_shops:31 - [236] Virtual Snow ️ Indoor Ski and Snowboard Training
+2025-11-09 17:35:25.502 | INFO     | src.scraper:scrape_california_ski_shops:31 - [237] Virtual Snow ❄️ Indoor Ski and Snowboard Training
+2025-11-09 17:35:28.991 | INFO     | src.scraper:scrape_california_ski_shops:31 - [238] Watta Bike Shop
+2025-11-09 17:35:32.186 | INFO     | src.scraper:scrape_california_ski_shops:31 - [239] West Shore Sports
+2025-11-09 17:35:36.277 | INFO     | src.scraper:scrape_california_ski_shops:31 - [240] West Shore Sports
+2025-11-09 17:35:40.113 | INFO     | src.scraper:scrape_california_ski_shops:31 - [241] Willard's Sport Shop
+2025-11-09 17:35:43.411 | INFO     | src.scraper:scrape_california_ski_shops:31 - [242] Winter Wonderland Ski Shop
+2025-11-09 17:35:47.116 | INFO     | src.scraper:scrape_california_ski_shops:75 - Total shops scraped: 242
+2025-11-09 17:35:47.155 | SUCCESS  | src.utils:save_to_csv:27 - Data saved to outputs/ski_shops_CA_2025-11-09_17-35-47.csv
+2025-11-09 17:35:47.156 | SUCCESS  | src.scraper:scrape_california_ski_shops:77 - Scraping completed successfully!
+2025-11-09 17:35:47.157 | INFO     | __main__:<module>:11 -  Scraper finished running.
